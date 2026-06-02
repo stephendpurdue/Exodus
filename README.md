@@ -4,7 +4,7 @@
 
 Exodus is a procedurally generated dungeon crawler created in Unity. Each run generates a unique dungeon layout using Binary Space Partitioning (BSP) for room placement, and random-walk algorithms for corridor generation. The game is available to play on itch.io.
 
-This game was created as the capstone project for my BSc in Game Development.
+This game was deployed as the capstone project for my BSc in Game Development.
 
 https://stephendpurdue.itch.io/exodus
 
